@@ -181,7 +181,7 @@ h2 { font-size: clamp(2.15rem, 4vw, 3.6rem); }
 .features { margin-block: 15px 0; padding-inline-start: 1.2em; }
 .features li + li { margin-top: 5px; }
 .features li::marker { color: var(--accent); }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 15px; margin-top: 21px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 21px; }
 .text-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--accent); font-size: .9rem; font-weight: 750; }
 .text-link:hover { color: #292180; }
 
@@ -219,7 +219,7 @@ h2 { font-size: clamp(2.15rem, 4vw, 3.6rem); }
 @media (max-width: 620px) {
   .shell { width: calc(100% - 36px); }
   .site-header { min-height: 66px; gap: 10px; }
-  .site-header .brand img { width: 102px; height: 24px; }
+  .site-header .brand img { width: 108px; height: auto; }
   .site-header nav a { font-size: .81rem; }
   .hero, .app-grid, .about-grid { grid-template-columns: 1fr; }
   .hero { padding-block: 48px 32px; }
