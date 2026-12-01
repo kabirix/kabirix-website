@@ -9,6 +9,8 @@ Plain static HTML with no build step. Cloudflare Pages deploys every push to `ma
 | Path | What it is |
 | --- | --- |
 | `index.html` | The page |
+| `styles.css` | Responsive website styles |
+| `assets/actua-preview.webp` | Optimized app preview from the [Actua repository](https://github.com/azimul-kabir/actua/blob/main/artwork/actua-hero.png) |
 | `favicon.svg` | Favicon (K with a wider gap so it stays open at 16 px) |
 | `apple-touch-icon.png` | 180×180 home-screen icon |
 | `assets/logo-light.svg` | Full logo for light backgrounds (ink `kabir`, indigo `ix`) |
