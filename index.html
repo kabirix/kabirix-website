@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabirix: small, private Android apps</title>
+<meta name="description" content="Kabirix is the publisher of Actua, Kor and Sotorko: small, private Android apps by Azimul Kabir.">
+<link rel="canonical" href="https://kabirix.azimulkabir.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#4038C0">
+<meta property="og:title" content="Kabirix">
+<meta property="og:description" content="Small, private Android apps: Actua, Kor and Sotorko.">
+<meta property="og:url" content="https://kabirix.azimulkabir.com/">
+<meta property="og:image" content="https://kabirix.azimulkabir.com/assets/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Hind+Siliguri:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111A2E;--indigo:#4038C0;--indigo-soft:#EEEDFB;--muted:#4B5563;--line:#E5E7EB;--bg:#F7F7FA}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--indigo)}
+a:hover{color:#2E27A0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:28px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header img{height:36px;width:auto;display:block}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a:hover{color:var(--indigo)}
+.hero{padding:56px 0 72px}
+.hero h1{margin:0 0 20px;font-size:clamp(36px,6vw,64px);line-height:1.05;font-weight:800;letter-spacing:-0.03em;max-width:15ch}
+.hero h1 span{color:var(--indigo)}
+.hero p{margin:0;font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:56ch}
+.apps{padding:0 0 80px}
+.apps h2,.about h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.card .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.card h3{margin:0;font-size:26px;font-weight:800;letter-spacing:-0.02em}
+.card h3 .bn{font-family:'Hind Siliguri',sans-serif;font-weight:600;font-size:20px;color:var(--muted);margin-left:6px}
+.tag{font-weight:600;font-size:17px;margin:0}
+.tag.bn{font-family:'Hind Siliguri',sans-serif;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.badge{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.b-live{background:#E3F5EA;color:#14653A}
+.b-test{background:#FFF1DB;color:#8A4B00}
+.b-soon{background:var(--indigo-soft);color:#2E27A0}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:#fff}
+.btn:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn.primary{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.btn.primary:hover{background:#2E27A0;border-color:#2E27A0;color:#fff}
+.about{padding:0 0 80px}
+.about .box{background:var(--ink);color:#fff;border-radius:24px;padding:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}
+.about h2{color:#B9B5FF}
+.about p{margin:0 0 12px;color:#D6D9E0;font-size:16.5px}
+.about ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.about li{color:#D6D9E0;font-size:16px}
+.about li b{color:#fff}
+.about a{color:#B9B5FF}
+.about a:hover{color:#fff}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="/" aria-label="Kabirix home"><img src="/assets/logo-light.svg" alt="Kabirix" width="153" height="36"></a>
+    <nav aria-label="Main">
+      <a href="#apps">Apps</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/kabirix">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Small, private apps for <span>everyday money</span>.</h1>
+      <p>Kabirix builds Android apps that keep your data on your phone: a budget that works without a server, a tax tracker for Bangladesh, and a scam checker in Bangla.</p>
+    </div>
+  </section>
+
+  <section class="apps" id="apps">
+    <div class="wrap">
+      <h2>Apps</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="top">
+            <h3>Actua</h3>
+            <span class="badge b-live">On Google Play</span>
+          </div>
+          <p class="tag">Actual Budget, made for Android.</p>
+          <p>A native Android client for Actual Budget. Use it on its own with no server, or sync with your self-hosted Actual server. Free and open source, with encrypted backups to Google Drive or WebDAV.</p>
+          <div class="links">
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.azimulkabir.actua">Get it on Google Play</a>
+            <a class="btn" href="https://actua.azimulkabir.com">Website</a>
+            <a class="btn" href="https://github.com/azimul-kabir/actua">Source</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="top">
+            <h3>Kor</h3>
+            <span class="badge b-soon">Coming soon</span>
+          </div>
+          <p class="tag">Know your income tax as you go.</p>
+          <p>Personal income tax for Bangladesh. Record income, investments and tax paid through the year, see what you owe, and prepare your wealth statement for the e-return. Offline, in English or Bangla.</p>
+          <div class="links">
+            <a class="btn primary" href="https://kor.azimulkabir.com">Website</a>
+            <a class="btn" href="mailto:kor@azimulkabir.com">Get updates</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="top">
+            <h3>Sotorko <span class="bn" lang="bn">সতর্ক</span></h3>
+            <span class="badge b-test">Closed testing</span>
+          </div>
+          <p class="tag bn" lang="bn">টাকা পাঠানোর আগে একবার যাচাই করুন</p>
+          <p>Checks suspicious messages and phone numbers on your phone, and explains the warning signs of fake bKash, Nagad and bank messages in Bangla. It can read the results aloud.</p>
+          <div class="links">
+            <a class="btn primary" href="https://groups.google.com/g/sotorko-testers">Join testing</a>
+            <a class="btn" href="https://sotorko.azimulkabir.com">Website</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="box">
+        <div>
+          <h2>About Kabirix</h2>
+          <p>Kabirix is the name I publish my apps under. Each one does a single job, works offline where it can, and keeps your figures on your device.</p>
+          <p>Azimul Kabir, Bangladesh · <a href="https://azimulkabir.com">azimulkabir.com</a></p>
+        </div>
+        <div>
+          <h2>Principles</h2>
+          <ul>
+            <li><b>Private by default.</b> Your data stays on your phone.</li>
+            <li><b>Built for Bangladesh.</b> Bangla where it matters.</li>
+            <li><b>Open where possible.</b> Source on GitHub.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kabirix · Azimul Kabir</span>
+    <span><a href="https://github.com/kabirix">github.com/kabirix</a></span>
+  </div>
+</footer>
+</body>
+</html>
