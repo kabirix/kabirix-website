@@ -16,6 +16,7 @@ Plain static HTML with no build step. Cloudflare Pages deploys every push to `ma
 | `assets/logo-light.svg` | Full logo for light backgrounds (ink `kabir`, indigo `ix`) |
 | `assets/logo-dark.svg` | Full logo for dark backgrounds (white `kabir`, light-indigo `ix`) |
 | `assets/wordmark-dark.svg` | Two-tone wordmark for the website header and footer |
+| `assets/wordmark-white.svg` | All-white wordmark for coloured backgrounds that clash with light indigo, such as the Kor Facebook cover |
 | `assets/mark.svg` | The K on its own |
 | `assets/icon.svg`, `assets/icon-512.png` | White K on indigo, full square. Use for Google Play and the GitHub org avatar |
 | `assets/icon-rounded.svg` | Rounded-corner icon for places that don't mask corners |
